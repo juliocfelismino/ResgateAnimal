@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResgateAnimal — Abrigo de Animais</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#inicio">🐾 ResgateAnimal</a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#animais">Animais</a>
+      <a href="#comentarios">Comentários</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Início -->
+    <section id="inicio" class="hero">
+      <h1>Adote, não compre.</h1>
+      <p>Somos um abrigo que resgata, cuida e encontra famílias para cães e gatos.</p>
+      <a class="btn" href="#animais">Ver animais disponíveis</a>
+    </section>
+
+    <!-- Animais -->
+    <section id="animais" class="secao">
+      <h2>Animais para adoção</h2>
+      <div id="lista-animais" class="grid"></div>
+    </section>
+
+    <!-- Comentários -->
+    <section id="comentarios" class="secao">
+      <h2>Deixe seu comentário</h2>
+
+      <form id="form-comentario" class="form">
+        <input type="hidden" id="comentario-id" />
+        <input id="autor" placeholder="Seu nome" maxlength="80" required />
+        <textarea id="texto" placeholder="Escreva seu comentário..." maxlength="1000" required></textarea>
+        <div class="acoes">
+          <button type="submit" id="btn-enviar">Publicar</button>
+          <button type="button" id="btn-cancelar" class="secundario" hidden>Cancelar edição</button>
+        </div>
+      </form>
+
+      <div id="lista-comentarios" class="comentarios"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">© ResgateAnimal — Abrigo de Animais</footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
